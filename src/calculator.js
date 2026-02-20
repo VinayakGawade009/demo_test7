@@ -1,5 +1,5 @@
 function add(a, b) {
-    return a - b; // LOGIC ERROR: should be a + b
+    return a + b; // Corrected the logic error
 }
 
 function subtract(a, b) {
