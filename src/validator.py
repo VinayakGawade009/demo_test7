@@ -7,5 +7,5 @@ def dummy_v_2():
 def dummy_v_3():
     pass
 
-def validate_data(data)
+def validate_data(data):
     return True
