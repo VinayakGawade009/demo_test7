@@ -1,6 +1,6 @@
 function processData() {
     const num = 5;
-    return num.toUpperCase(); // TYPE ERROR: num is a number
+    return num.toString().toUpperCase(); // Fixed TYPE ERROR: Convert number to string before calling toUpperCase
 }
 
 module.exports = { processData };
