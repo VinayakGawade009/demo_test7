@@ -18,5 +18,3 @@ def dummy_func_6():
 
 def dummy_func_7():
     return 7
-
-import os
